@@ -22,7 +22,7 @@
     <div class="overline"><span class="dot"></span> ENGINEERING · DESIGN · HUMAN FACTORS</div>
     <h1 id="intro">Designing for<br>the <em>human</em><br>in the system.</h1>
     <p class="hero-description">I’m Zhenjie Wang, an MSc Ergonomics student at the Technical University of Munich. I explore how thoughtful interfaces, perceptual design and intelligent systems can make complex tasks more understandable.</p>
-    <div class="hero-meta"><span><strong>01</strong> Selected projects</span><span><strong>↘</strong> Human-centred design</span></div>
+    <div class="hero-meta"><span><strong>03</strong> Selected projects</span><span><strong>↘</strong> Human-centred design</span></div>
     <a class="small-link" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
   </div>
   <div class="hero-art" aria-hidden="true">
@@ -74,6 +74,56 @@
     </div>
     <aside class="provenance"><div><span class="overline">TRANSPARENCY</span><h4>AI-assisted development</h4></div><div><p>I directed the goal, audience, constraints and approval process. Claude Code performed nearly all hands-on concept development, coding, model training, testing and documentation; Dot assisted with project coordination and publication. The resulting work is shared with this attribution rather than presented as independently written software.</p><a href="https://github.com/zhenjiewang460-ui/faltwerk/blob/main/docs/AI_DISCLOSURE.md">Full AI disclosure <span aria-hidden="true">↗</span></a></div></aside>
     <div class="project-links" aria-label="Faltwerk project links"><a class="button primary-button" href="https://github.com/zhenjiewang460-ui/faltwerk">Explore repository <span aria-hidden="true">↗</span></a><a class="button" href="https://youtu.be/47F5KaqgLAw">Watch the demo <span aria-hidden="true">↗</span></a><a class="button" href="https://devpost.com/software/faltwerk">Devpost submission <span aria-hidden="true">↗</span></a></div>
+  </article>
+  <article class="project" aria-labelledby="crosscue-title">
+    <div class="project-intro">
+      <div><span class="pill"><span class="dot green"></span> PUBLISHED PROTOTYPE &#183; 2026</span><h3 id="crosscue-title">CrossCue<span>.</span></h3><p class="project-tag">Accessible trips, not isolated fixes.</p></div>
+      <p class="summary">An accessible route-planning prototype that models the trip as a whole, then helps a city identify sets of improvements that can open it.</p>
+    </div>
+    <figure class="screenshot primary">
+      <div class="windowbar"><div class="window-dots"><i></i><i></i><i></i></div><span>CrossCue &#183; route diagnosis</span><span>01 / 02</span></div>
+      <img src="assets/crosscue-blocked.png" alt="CrossCue route diagnosis showing a blocked journey and the complementary accessibility fixes needed to open it." loading="lazy">
+      <figcaption>Actual prototype: the route is blocked until the combination of barriers has been addressed.</figcaption>
+    </figure>
+    <div class="project-grid">
+      <div class="case-text"><h4>Designing around individual needs</h4><p>CrossCue models crossing time, rest distance, navigation cues and physical access constraints. It distinguishes verified, blocked and unknown segments rather than treating missing map data as a pass.</p></div>
+      <div class="case-text"><h4>Plan complementary interventions</h4><p>The planning engine compares bundles of fixes with single-fix baselines under a synthetic effort budget. The offline app also includes a King's Cross OpenStreetMap example with explicit gaps in the underlying data.</p></div>
+    </div>
+    <div class="metrics" aria-label="Simulated results, not real-world accessibility validation">
+      <div><span class="metric-number">40</span><span class="metric-title">Simulated districts</span><span class="metric-detail">Evaluation dataset</span></div>
+      <div><span class="metric-number">57<span class="unit">%</span></span><span class="metric-title">Trips open before fixes</span><span class="metric-detail">Synthetic districts</span></div>
+      <div><span class="metric-number">85<span class="unit">%</span></span><span class="metric-title">Trips open with sets</span><span class="metric-detail">At 30 effort points</span></div>
+      <div><span class="metric-number">78<span class="unit">%</span></span><span class="metric-title">Best single-fix baseline</span><span class="metric-detail">Same simulated budget</span></div>
+    </div>
+    <p class="metrics-note">Results are synthetic and do not establish real-world safety or accessibility. No human participants or on-street validation. <a href="https://github.com/zhenjiewang460-ui/crosscue">Read the methodology and limitations &#8599;</a></p>
+    <figure class="screenshot" style="margin-top:28px"><img src="assets/crosscue-city.png" alt="CrossCue city intervention planner comparing combinations of accessibility fixes under a budget." loading="lazy"><figcaption>02 / City-level comparison of intervention strategies.</figcaption></figure>
+    <aside class="provenance"><div><span class="overline">TRANSPARENCY</span><h4>AI-assisted development</h4></div><div><p>I directed the project goals and reviewed the deliverables. Claude Code assisted substantially with research, design, implementation, experiments and documentation; Dot coordinated submission. The prototype is not an independent human study.</p><a href="https://github.com/zhenjiewang460-ui/crosscue/blob/main/docs/SOURCES.md">Sources, licence and AI use &#8599;</a></div></aside>
+    <div class="project-links" aria-label="CrossCue project links"><a class="button primary-button" href="https://github.com/zhenjiewang460-ui/crosscue">Explore repository <span aria-hidden="true">&#8599;</span></a><a class="button" href="https://devpost.com/software/crosscue-bjr523">Devpost submission <span aria-hidden="true">&#8599;</span></a></div>
+  </article>
+  <article class="project" aria-labelledby="otherlight-title">
+    <div class="project-intro">
+      <div><span class="pill"><span class="dot green"></span> PUBLISHED PROTOTYPE &#183; 2026</span><h3 id="otherlight-title">Otherlight<span>.</span></h3><p class="project-tag">See the rule behind the answer.</p></div>
+      <p class="summary">An interactive physics learning prototype that identifies possible misconceptions about electrical circuits, then contrasts the learner's inferred model with ideal circuit physics.</p>
+    </div>
+    <figure class="screenshot primary">
+      <div class="windowbar"><div class="window-dots"><i></i><i></i><i></i></div><span>Otherlight &#183; compare two worlds</span><span>01 / 02</span></div>
+      <img src="assets/otherlight-two-worlds.png" alt="Otherlight's side-by-side comparison of the learner's inferred circuit model and the ideal physics model." loading="lazy">
+      <figcaption>Actual prototype: two worlds reveal how an inferred misconception changes predicted brightness.</figcaption>
+    </figure>
+    <div class="project-grid">
+      <div class="case-text"><h4>Diagnosing mental models</h4><p>Rather than simply marking answers right or wrong, the tool estimates which of 44 distinguishable circuit-rule programs best explains answers, and picks the next informative drawing.</p></div>
+      <div class="case-text"><h4>Transparent and adaptive</h4><p>It includes an uncertainty outcome, explanatory repair circuits and a one-file offline experience. The evaluation compares question-selection strategies using simulated learners, not real pupils.</p></div>
+    </div>
+    <div class="metrics" aria-label="Algorithm results on simulated learners only">
+      <div><span class="metric-number">44</span><span class="metric-title">Distinct rule programs</span><span class="metric-detail">Represented hypotheses</span></div>
+      <div><span class="metric-number">83<span class="unit">%</span></span><span class="metric-title">Correct leading idea</span><span class="metric-detail">After 3 circuits; 69% random</span></div>
+      <div><span class="metric-number">96<span class="unit">%</span></span><span class="metric-title">Correct leading idea</span><span class="metric-detail">After 7 circuits; simulated</span></div>
+      <div><span class="metric-number">0</span><span class="metric-title">Human learner studies</span><span class="metric-detail">Learning benefit not established</span></div>
+    </div>
+    <p class="metrics-note">These figures are from a simulated algorithm evaluation, not evidence of improved learning. <a href="https://github.com/zhenjiewang460-ui/otherlight">Read the experiments and study plan &#8599;</a></p>
+    <figure class="screenshot" style="margin-top:28px"><img src="assets/otherlight-evidence.png" alt="Otherlight technical evidence screen showing the simulated evaluation and comparison of methods." loading="lazy"><figcaption>02 / Simulation results and study limitations.</figcaption></figure>
+    <aside class="provenance"><div><span class="overline">TRANSPARENCY</span><h4>AI-assisted development</h4></div><div><p>I directed the project goal and reviewed the deliverables. Claude Code proposed the concept and wrote the code, tests, interface, film and draft text; Dot assisted with coordination and publication. No hosted AI model runs in the app.</p><a href="https://github.com/zhenjiewang460-ui/otherlight#ai-use">AI disclosure &#8599;</a></div></aside>
+    <div class="project-links" aria-label="Otherlight project links"><a class="button primary-button" href="https://zhenjiewang460-ui.github.io/otherlight/">Try the prototype <span aria-hidden="true">&#8599;</span></a><a class="button" href="https://github.com/zhenjiewang460-ui/otherlight">Explore repository <span aria-hidden="true">&#8599;</span></a><a class="button" href="https://devpost.com/software/otherlight">Devpost submission <span aria-hidden="true">&#8599;</span></a></div>
   </article>
 </section>
 <section id="approach" class="approach" aria-labelledby="approach-title">
